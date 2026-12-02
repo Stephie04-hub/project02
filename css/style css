@@ -1,1 +1,94 @@
+* {
+	margin: 0;
+}
+@import url('https://fonts.googleapis.com/css2?family=BBH+Bogle&family=DM+Serif+Display:ital@0;1&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Sancreek&family=Science+Gothic:wght@100..900&display=swap');
+h1{
+  color: teal;
+}
+h1{ text-shadow: 5px 5px 5px  white;}
+
+
+
+body {
+	min-height: 100vh;
+	display: flex;
+	flex-direction: column;
+}
+
+header {
+	background-color: lime;
+	text-align: center;
+	padding: 20px;
+}
+
+nav a {
+	text-decoration: none;
+}
+
+nav a:hover {
+	text-decoration: underline;
+}
+
+main {
+	flex: 1;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+	padding: 10px;
+	max-width:800px;
+	margin: auto;
+}
+
+article {
+	background-color: orange;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	padding: 10px;
+}
+
+article img {
+	width: 100%;
+}
+
+article p {
+	flex: 1;
+	display: flex;
+	align-items: center;
+	background-color: gold;
+
+}
+
+article a {
+	border: 1px ;
+	padding: 10px;
+	background-color: magenta;
+	text-decoration: none;
+}
+
+section {
+	background-color: yellow;
+	grid-column-start: 1;
+	grid-column-end: 3;
+}
+
+footer {
+	background-color: #ffd5c0;
+	text-align: center;
+	padding: 20px;
+}
+footer p{
+  background-color: lightblue;
+}
+
+@media (max-width:600px) {
+	main {
+		background-color: red;
+     }
+	@media (max-width:400px) {
+	main {
+		background-color: black;
+		grid-template-columns: 1fr ;
+	}
+}
 
